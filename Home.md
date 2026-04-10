@@ -101,4 +101,4 @@ No data is stored, tracked, or transmitted outside of the user's Google account.
 
 ## 👨‍💻 Author
 
-Created by Josué Luna
+Developed by Josué Luna
