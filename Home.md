@@ -60,7 +60,7 @@ Google API scopes:
 This extension only processes data locally and writes to your selected Google Sheet.
 
 👉 Privacy Policy:  
-https://TU-LINK-DE-GITHUB-PAGES/privacy.html
+https://josueluna.github.io/LinkedIn_to_Sheets/privacy.html
 
 ---
 
