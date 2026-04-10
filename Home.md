@@ -1,0 +1,91 @@
+# LinkedIn to Sheets
+
+A Chrome extension that extracts LinkedIn profile data and sends it directly to Google Sheets.
+
+---
+
+## 🚀 What does it do?
+
+This extension allows you to quickly collect publicly available LinkedIn profile information and store it in a structured Google Sheet.
+
+### Extracted data:
+- Name
+- Current company
+- Current position
+- Location
+- Profile URL
+
+---
+
+## ⚙️ How it works
+
+1. Open a LinkedIn profile  
+2. Click the extension  
+3. Connect your Google account  
+4. Select a spreadsheet and tab  
+5. Click **"Paste Current Profile"**
+
+The data will be automatically inserted into your Google Sheet.
+
+---
+
+## ✨ Features
+
+- 🔗 One-click LinkedIn profile extraction  
+- 📊 Direct integration with Google Sheets  
+- 📁 Spreadsheet and tab selection  
+- 🚫 Duplicate profile detection  
+- 🔢 Automatic row management  
+
+---
+
+## 🔐 Permissions explained
+
+This extension requires:
+
+- `storage` → to save user preferences  
+- `identity` → to connect to your Google account  
+- `activeTab` → to read the current LinkedIn page  
+- `scripting` → to extract profile data  
+
+Google API scopes:
+
+- `spreadsheets` → to write data  
+- `drive.metadata.readonly` → to list your spreadsheets  
+
+---
+
+## 🔒 Privacy
+
+This extension only processes data locally and writes to your selected Google Sheet.
+
+👉 Privacy Policy:  
+https://TU-LINK-DE-GITHUB-PAGES/privacy.html
+
+---
+
+## 🛠 Troubleshooting
+
+**Unexpected error**
+→ Try reconnecting your Google account  
+
+**Can't select spreadsheet**
+→ Make sure permissions were granted  
+
+**Duplicate profiles**
+→ The extension checks existing profile URLs before inserting  
+
+---
+
+## 📌 Roadmap
+
+- Custom column mapping  
+- Bulk profile extraction  
+- UI improvements  
+- Multi-sheet workflows  
+
+---
+
+## 👨‍💻 Author
+
+Created by Josué Luna
