@@ -1,4 +1,4 @@
-# LinkedIn to Sheets
+## LinkedIn to Sheets Chrome Extension
 
 A Chrome extension that extracts LinkedIn profile data and sends it directly to Google Sheets.
 
