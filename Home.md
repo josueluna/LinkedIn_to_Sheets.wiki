@@ -29,6 +29,15 @@ The data will be automatically inserted into your Google Sheet.
 
 ---
 
+## 🎯 Use Cases
+
+- Recruiting pipelines  
+- Lead generation  
+- Market research  
+- Candidate tracking  
+
+---
+
 ## ✨ Features
 
 - 🔗 One-click LinkedIn profile extraction  
