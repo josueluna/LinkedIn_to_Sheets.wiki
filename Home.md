@@ -1,6 +1,6 @@
 ## LinkedIn to Sheets Chrome Extension
 
-A Chrome extension that extracts LinkedIn profile data and sends it directly to Google Sheets.
+A Chrome extension that extracts publicly available LinkedIn profile data and sends it directly to a Google Sheet.
 
 ---
 
@@ -22,7 +22,7 @@ It is designed for recruiters, researchers, and professionals who need to organi
 ## ⚙️ How it works
 
 1. Open a LinkedIn profile  
-2. Click the extension  
+2. Click the extension icon
 3. Connect your Google account  
 4. Select a spreadsheet and tab  
 5. Click **"Paste Current Profile"**
@@ -72,6 +72,8 @@ This extension only processes data locally and writes to your selected Google Sh
 
 👉 Privacy Policy:  
 https://josueluna.github.io/LinkedIn_to_Sheets/privacy.html
+
+No data is stored, tracked, or transmitted outside of the user's Google account.
 
 ---
 
