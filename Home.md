@@ -8,6 +8,8 @@ A Chrome extension that extracts LinkedIn profile data and sends it directly to 
 
 This extension allows you to quickly collect publicly available LinkedIn profile information and store it in a structured Google Sheet.
 
+It is designed for recruiters, researchers, and professionals who need to organize LinkedIn data efficiently.
+
 ### Extracted data:
 - Name
 - Current company
